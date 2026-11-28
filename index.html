@@ -427,7 +427,8 @@ setInterval(() => {
   if (new Date().toDateString() !== bootDay && !document.getElementById("home").hidden) location.reload();
 }, 10 * 60 * 1000);
 
-const nameToKey = n => Object.keys(SPECIES).find(k => SPECIES[k].name === n);
+// A clip borrowed from an earlier day is named like "Eastern Towhee (from Friday)": look it up by the bird alone.
+const nameToKey = n => { const bird = String(n).replace(/ \(from [A-Za-z]+\)$/, ""); return Object.keys(SPECIES).find(k => SPECIES[k].name === bird); };
 const fmtTime = hhmm => {
   if (!hhmm) return "";
   let [h, m] = hhmm.split(":").map(Number);
@@ -521,7 +522,7 @@ function startChorus() {
   // Real chorus audio if the file exists, otherwise a recreated one
   const au = new Audio(); au.preload = "auto"; au.volume = CHORUS_VOLUME;
   let decided = false;
-  const SAMPLE = {"order": ["Carolina Chickadee", "Carolina Wren", "Tufted Titmouse", "Northern Cardinal", "White-breasted Nuthatch"], "clip_sec": 4, "caption": "Sample · birds to expect at Pendleton Library once your unit arrives", "note": "Sample birdsong, not recorded at Pendleton Library. These are birds from your area that you can expect to hear once your unit arrives. Recordings: Chase Harris, via iNaturalist (CC0); trimmed and levelled."};
+  const SAMPLE = {"order": ["Carolina Chickadee", "Carolina Wren", "Northern Cardinal", "White-breasted Nuthatch"], "clip_sec": 4, "caption": "Sample · birds to expect at Pendleton Library once your unit arrives", "note": "Sample birdsong, not recorded at Pendleton Library. These are birds from your area that you can expect to hear once your unit arrives. Recordings: Chase Harris, via iNaturalist (CC0); trimmed and levelled."};
   const useSynth = () => {
     if (decided || stopped) return; decided = true;
     let settled = false;
@@ -534,7 +535,7 @@ function startChorus() {
     }, { once: true });
     au.addEventListener("error", () => { if (settled || stopped) return; settled = true; synth(); }, { once: true });
     timers.push(setTimeout(() => { if (settled || stopped) return; settled = true; synth(); }, 4000));
-    au.src = "sample-chorus.mp3?v=fc5cca43";
+    au.src = "sample-chorus.mp3?v=75acf17c";
   };
   const useReal = () => {
     if (decided || stopped) return; decided = true; realAudio = au;
