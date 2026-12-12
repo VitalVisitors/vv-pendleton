@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Barred Owl",
+  "Barred Owl",
+  "Downy Woodpecker",
+  "White-throated Sparrow",
+  "Red-bellied Woodpecker",
+  "Carolina Wren",
+  "White-throated Sparrow"
+ ],
+ "clips": [
+  "2026/12/strix_varia_81p_20261212T055243Z.m4a",
+  "2026/12/strix_varia_86p_20261212T055354Z.m4a",
+  "2026/12/dryobates_pubescens_85p_20261212T071854Z.m4a",
+  "2026/12/zonotrichia_albicollis_93p_20261212T080924Z.m4a",
+  "2026/12/melanerpes_carolinus_76p_20261212T082908Z.m4a",
+  "2026/12/thryothorus_ludovicianus_76p_20261212T083752Z.m4a",
+  "2026/12/zonotrichia_albicollis_83p_20261212T084755Z.m4a"
+ ]
+}
