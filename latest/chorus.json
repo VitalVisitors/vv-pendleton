@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-19",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "White-throated Sparrow",
+  "White-throated Sparrow",
+  "White-breasted Nuthatch",
+  "Tufted Titmouse",
+  "Eastern Towhee",
+  "Downy Woodpecker",
+  "Downy Woodpecker"
+ ],
+ "clips": [
+  "2026/12/zonotrichia_albicollis_99p_20261219T072057Z.m4a",
+  "2026/12/zonotrichia_albicollis_100p_20261219T072123Z.m4a",
+  "2026/12/sitta_carolinensis_86p_20261219T072723Z.m4a",
+  "2026/12/baeolophus_bicolor_90p_20261219T073023Z.m4a",
+  "2026/12/pipilo_erythrophthalmus_85p_20261219T074917Z.m4a",
+  "2026/12/dryobates_pubescens_90p_20261219T074932Z.m4a",
+  "2026/12/dryobates_pubescens_94p_20261219T075019Z.m4a"
+ ]
+}

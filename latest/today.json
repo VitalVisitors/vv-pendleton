@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T09:07:02",
+ "species": [
+  {
+   "name": "White-throated Sparrow",
+   "sci": "Zonotrichia albicollis",
+   "count": 36,
+   "first": "07:14",
+   "times": [
+    "07:14",
+    "07:15",
+    "07:19",
+    "07:20",
+    "07:21",
+    "07:22",
+    "07:24",
+    "07:25",
+    "07:32",
+    "07:34",
+    "07:36",
+    "07:37",
+    "07:38",
+    "07:40",
+    "07:41",
+    "07:42",
+    "07:43",
+    "07:46",
+    "07:47",
+    "08:16",
+    "08:17",
+    "08:31",
+    "08:55",
+    "08:56",
+    "09:00",
+    "09:03",
+    "09:06"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ]
+   ],
+   "slug": "white-throated-sparrow",
+   "art": "birds/white-throated-sparrow.webp"
+  },
+  {
+   "name": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "count": 4,
+   "first": "07:30",
+   "times": [
+    "07:30",
+    "07:49",
+    "07:50"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ]
+   ],
+   "slug": "downy-woodpecker",
+   "art": "birds/downy-woodpecker.webp"
+  },
+  {
+   "name": "White-breasted Nuthatch",
+   "sci": "Sitta carolinensis",
+   "count": 3,
+   "first": "07:27",
+   "times": [
+    "07:27",
+    "07:28",
+    "08:10"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ],
+    [
+     14,
+     17
+    ]
+   ],
+   "slug": "white-breasted-nuthatch",
+   "art": "birds/white-breasted-nuthatch.webp"
+  },
+  {
+   "name": "Tufted Titmouse",
+   "sci": "Baeolophus bicolor",
+   "count": 2,
+   "first": "07:28",
+   "times": [
+    "07:28",
+    "07:30"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "slug": "tufted-titmouse",
+   "art": "birds/tufted-titmouse.webp"
+  },
+  {
+   "name": "Eastern Towhee",
+   "sci": "Pipilo erythrophthalmus",
+   "count": 1,
+   "first": "07:49",
+   "times": [
+    "07:49"
+   ],
+   "best": [
+    [
+     7,
+     10
+    ]
+   ],
+   "slug": "eastern-towhee",
+   "art": "birds/eastern-towhee.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  36,
+  6,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
