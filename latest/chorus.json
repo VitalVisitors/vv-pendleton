@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-26",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Barred Owl",
+  "Carolina Wren",
+  "White-breasted Nuthatch",
+  "Tufted Titmouse",
+  "Hairy Woodpecker",
+  "Downy Woodpecker",
+  "White-throated Sparrow"
+ ],
+ "clips": [
+  "2026/12/strix_varia_91p_20261226T061152Z.m4a",
+  "2026/12/thryothorus_ludovicianus_85p_20261226T071245Z.m4a",
+  "2026/12/sitta_carolinensis_88p_20261226T073146Z.m4a",
+  "2026/12/baeolophus_bicolor_96p_20261226T081318Z.m4a",
+  "2026/12/leuconotopicus_villosus_97p_20261226T081412Z.m4a",
+  "2026/12/dryobates_pubescens_97p_20261226T083431Z.m4a",
+  "2026/12/zonotrichia_albicollis_86p_20261226T084552Z.m4a"
+ ]
+}
