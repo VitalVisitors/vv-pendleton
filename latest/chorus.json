@@ -1,0 +1,15 @@
+{
+ "date": "2027-01-02",
+ "clip_sec": 6.33,
+ "style": 8,
+ "order": [
+  "Tufted Titmouse",
+  "Eastern Towhee",
+  "Red-bellied Woodpecker"
+ ],
+ "clips": [
+  "2027/01/baeolophus_bicolor_98p_20270102T080405Z.m4a",
+  "2027/01/pipilo_erythrophthalmus_97p_20270102T082102Z.m4a",
+  "2027/01/melanerpes_carolinus_78p_20270102T092711Z.m4a"
+ ]
+}
